@@ -39407,6 +39407,54 @@
       "oi_short_amt": 1056280,
       "oi_net_lots": -246554,
       "oi_net_amt": -851374
+    },
+    {
+      "date": "2026-12-23",
+      "category": "自營商",
+      "long_lots": 219975,
+      "long_amt": 86426,
+      "short_lots": 231492,
+      "short_amt": 71156,
+      "net_lots": -11517,
+      "net_amt": 15270,
+      "oi_long_lots": 179709,
+      "oi_long_amt": 50395,
+      "oi_short_lots": 319342,
+      "oi_short_amt": 195994,
+      "oi_net_lots": -139633,
+      "oi_net_amt": -145599
+    },
+    {
+      "date": "2026-12-23",
+      "category": "投信",
+      "long_lots": 381,
+      "long_amt": 2848,
+      "short_lots": 19646,
+      "short_amt": 32674,
+      "net_lots": -19265,
+      "net_amt": -29826,
+      "oi_long_lots": 131111,
+      "oi_long_amt": 795214,
+      "oi_short_lots": 27888,
+      "oi_short_amt": 30267,
+      "oi_net_lots": 103223,
+      "oi_net_amt": 764947
+    },
+    {
+      "date": "2026-12-23",
+      "category": "外資及陸資",
+      "long_lots": 1037005,
+      "long_amt": 1005325,
+      "short_lots": 1034638,
+      "short_amt": 948726,
+      "net_lots": 2367,
+      "net_amt": 56599,
+      "oi_long_lots": 322415,
+      "oi_long_amt": 220624,
+      "oi_short_lots": 569189,
+      "oi_short_amt": 981141,
+      "oi_net_lots": -246774,
+      "oi_net_amt": -760517
     }
   ],
   "skipped_dates": [
@@ -40667,6 +40715,13 @@
       "trust_net": 343492,
       "dealer_net": 744831,
       "total_net": -5481602
+    },
+    {
+      "date": "2026-12-23",
+      "foreign_net": -3410843,
+      "trust_net": -66728,
+      "dealer_net": 437845,
+      "total_net": -3039726
     }
   ],
   "margin": [
@@ -52513,6 +52568,13 @@
       "short_net_lots": -19656,
       "financing_balance": 8503634,
       "short_balance": 210009
+    },
+    {
+      "date": "2026-12-23",
+      "financing_net_lots": 66863,
+      "short_net_lots": -18043,
+      "financing_balance": 8563149,
+      "short_balance": 225216
     }
   ],
   "options": [
@@ -64917,6 +64979,84 @@
       "net_amt": 43062,
       "oi_net_lots": -2852,
       "oi_net_amt": 44914
+    },
+    {
+      "date": "2026-12-23",
+      "side": "CALL",
+      "category": "自營商",
+      "buy_lots": 80099,
+      "buy_amt": 674642,
+      "sell_lots": 105219,
+      "sell_amt": 576623,
+      "net_lots": -25120,
+      "net_amt": 98019,
+      "oi_net_lots": 4887,
+      "oi_net_amt": 329894
+    },
+    {
+      "date": "2026-12-23",
+      "side": "CALL",
+      "category": "投信",
+      "buy_lots": 0,
+      "buy_amt": 0,
+      "sell_lots": 15322,
+      "sell_amt": 671700,
+      "net_lots": -15322,
+      "net_amt": -671700,
+      "oi_net_lots": -23472,
+      "oi_net_amt": -805337
+    },
+    {
+      "date": "2026-12-23",
+      "side": "CALL",
+      "category": "外資及陸資",
+      "buy_lots": 142997,
+      "buy_amt": 1082344,
+      "sell_lots": 137096,
+      "sell_amt": 721390,
+      "net_lots": 5901,
+      "net_amt": 360955,
+      "oi_net_lots": 13493,
+      "oi_net_amt": 423501
+    },
+    {
+      "date": "2026-12-23",
+      "side": "PUT",
+      "category": "自營商",
+      "buy_lots": 57695,
+      "buy_amt": 587435,
+      "sell_lots": 59228,
+      "sell_amt": 495065,
+      "net_lots": -1533,
+      "net_amt": 92370,
+      "oi_net_lots": -644,
+      "oi_net_amt": 210661
+    },
+    {
+      "date": "2026-12-23",
+      "side": "PUT",
+      "category": "投信",
+      "buy_lots": 0,
+      "buy_amt": 0,
+      "sell_lots": 0,
+      "sell_amt": 0,
+      "net_lots": 0,
+      "net_amt": 0,
+      "oi_net_lots": 14,
+      "oi_net_amt": 729
+    },
+    {
+      "date": "2026-12-23",
+      "side": "PUT",
+      "category": "外資及陸資",
+      "buy_lots": 133445,
+      "buy_amt": 1189403,
+      "sell_lots": 131867,
+      "sell_amt": 1128057,
+      "net_lots": 1578,
+      "net_amt": 61346,
+      "oi_net_lots": -262,
+      "oi_net_amt": -21969
     }
   ],
   "twse": [
@@ -136067,6 +136207,48 @@
       "buy": 329260371183,
       "sell": 347119728595,
       "net": -17859357412
+    },
+    {
+      "date": "2026-12-23",
+      "category": "自營商(自行買賣)",
+      "buy": 4697471317,
+      "sell": 8290749824,
+      "net": -3593278507
+    },
+    {
+      "date": "2026-12-23",
+      "category": "自營商(避險)",
+      "buy": 1785043962,
+      "sell": 4066294800,
+      "net": -2281250838
+    },
+    {
+      "date": "2026-12-23",
+      "category": "投信",
+      "buy": 50663480718,
+      "sell": 60175010008,
+      "net": -9511529290
+    },
+    {
+      "date": "2026-12-23",
+      "category": "外資及陸資(不含外資自營商)",
+      "buy": 265642324574,
+      "sell": 255204831504,
+      "net": 10437493070
+    },
+    {
+      "date": "2026-12-23",
+      "category": "外資自營商",
+      "buy": 0,
+      "sell": 0,
+      "net": 0
+    },
+    {
+      "date": "2026-12-23",
+      "category": "合計",
+      "buy": 322788320571,
+      "sell": 327736886136,
+      "net": -4948565565
     }
   ]
 }
